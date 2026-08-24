@@ -50,7 +50,7 @@
         "conventionalCommitBuilder.scopes": {
           "type": "array",
           "default": [],
-          "description": "Scopes that will appear as options in the scopes prompt."
+          "description": "Scope options used when Visual Studio Code settings are the active configuration source. Project configuration replaces this list; lists from different sources are not merged."
         },
         "conventionalCommitBuilder.referenceRegex": {
           "type": "string",
@@ -83,7 +83,7 @@
         "conventionalCommitBuilder.showCommit": {
           "type": "boolean",
           "default": false,
-          "description": "Show your commit message within the Source Control tab."
+          "description": "Populate the Source Control input with the generated message. This does not prevent automatic commit; set autoCommit to false for review."
         },
         "conventionalCommitBuilder.autoCommit": {
           "type": "boolean",
@@ -93,27 +93,27 @@
         "conventionalCommitBuilder.disableEmoji": {
           "type": "boolean",
           "default": false,
-          "description": "Disable the emoji prompt and it appearing in commit messages."
+          "description": "Skip the emoji prompt in the regular new-commit flow. Saved commonCommits can still provide an emoji."
         },
         "conventionalCommitBuilder.disableReference": {
           "type": "boolean",
           "default": false,
-          "description": "Disable the reference prompt and it appearing in commit messages."
+          "description": "Skip the reference prompt in the regular new-commit flow. The current commonCommits flow can still display it."
         },
         "conventionalCommitBuilder.disableBody": {
           "type": "boolean",
           "default": false,
-          "description": "Disable the body prompt and it appearing in commit messages."
+          "description": "Skip the body prompt in the regular new-commit flow. Saved commonCommits can still provide a body."
         },
         "conventionalCommitBuilder.disableFooter": {
           "type": "boolean",
           "default": false,
-          "description": "Disable the footer prompt and it appearing in commit messages."
+          "description": "Skip the footer prompt in the regular new-commit flow. Saved commonCommits can still provide a footer."
         },
         "conventionalCommitBuilder.customTypes": {
           "type": "array",
           "default": [],
-          "description": "Add your own types to the type list.",
+          "description": "Append custom entries to the eight built-in commit types when Visual Studio Code settings are active. Project configuration replaces this source; lists are not merged.",
           "examples": [
             [
               {
@@ -127,7 +127,7 @@
         "conventionalCommitBuilder.commonCommits": {
           "type": "array",
           "default": [],
-          "description": "Add your common commit messages to the list."
+          "description": "Reusable commit messages used when Visual Studio Code settings are the active configuration source. Project configuration replaces this list; lists are not merged."
         }
       }
     },
